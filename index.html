@@ -234,6 +234,8 @@ section{padding:130px 0 110px;position:relative;}
 .plate-track::-webkit-scrollbar-thumb{background:var(--rose);}
 .plate{flex:0 0 280px;scroll-snap-align:start;user-select:none;}
 .plate .frame{aspect-ratio:3/4;position:relative;overflow:hidden;border:1px solid #3a3226;}
+.plate .frame img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15) contrast(1.03);transition:transform .5s ease, filter .5s ease;}
+.plate:hover .frame img{transform:scale(1.05);filter:grayscale(0) contrast(1.03);}
 .plate .frame::after{content:"";position:absolute;inset:0;opacity:0;background:var(--gradient-soft);transition:opacity .3s ease;}
 .plate:hover .frame::after{opacity:1;}
 .plate .meta{padding:16px 4px;border-top:1px solid #3a3226;margin-top:14px;}
@@ -530,8 +532,8 @@ footer ul li a:hover{color:var(--rose);}
       </div>
       <div class="drag-hint"><svg><use href="#ic-arrow"/></svg> arraste pro lado</div>
       <div class="plate-track" id="plateTrack">
-        <div class="plate" data-reveal="fade"><div class="frame sw-1"></div><div class="meta"><div class="n">Plate 01 · Animale</div><h4>Animal print</h4><div class="price">a partir de R$25</div></div></div>
-        <div class="plate tall" data-reveal="fade" style="transition-delay:.05s"><div class="frame sw-2"></div><div class="meta"><div class="n">Plate 02 · Farm</div><h4>Estampas & cor</h4><div class="price">a partir de R$20</div></div></div>
+        <div class="plate" data-reveal="fade"><div class="frame"><img src="img-logo/plate-animale.jpg" alt="Look animal print our.secondhand_"></div><div class="meta"><div class="n">Plate 01 · Animale</div><h4>Animal print</h4><div class="price">a partir de R$25</div></div></div>
+        <div class="plate tall" data-reveal="fade" style="transition-delay:.05s"><div class="frame"><img src="img-logo/plate-farm.jpg" alt="Look estampas e cor our.secondhand_"></div><div class="meta"><div class="n">Plate 02 · Farm</div><h4>Estampas & cor</h4><div class="price">a partir de R$20</div></div></div>
         <div class="plate" data-reveal="fade" style="transition-delay:.1s"><div class="frame sw-3"></div><div class="meta"><div class="n">Plate 03 · Zara</div><h4>Curinga do closet</h4><div class="price">a partir de R$5</div></div></div>
         <div class="plate tall" data-reveal="fade" style="transition-delay:.15s"><div class="frame sw-4"></div><div class="meta"><div class="n">Plate 04 · Seleção</div><h4>Acessórios</h4><div class="price">a partir de R$5</div></div></div>
         <div class="plate" data-reveal="fade" style="transition-delay:.2s"><div class="frame sw-5"></div><div class="meta"><div class="n">Plate 05 · Mix</div><h4>Editorial</h4><div class="price">consulte valor</div></div></div>
